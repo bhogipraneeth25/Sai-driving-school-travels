@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sell Your Car | Post Car Listing | Sai Travels</title>
+    <meta
+      name="description"
+      content="Sell your car easily with Sai Travels. Submit your vehicle details and get verified listing with admin approval."
+    />
+    <link rel="icon" href="./images/Travel-logo.png" />
+    <link
+      rel="canonical"
+      href="https://saidrivingschoolandtravels.in/sellcar.html"
+    />
+    <meta property="og:title" content="Sell Your Car | Sai Travels" />
+    <meta
+      property="og:image"
+      content="https://saidrivingschoolandtravels.in/images/Travel-logo.png"
+    />
+    <meta name="theme-color" content="#0b1f3a" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="nav-space">
+      <nav>
+        <div class="nav-container">
+          <a href="index.html" class="logo">
+            <img src="images/Travel-logo.png" alt="Sai Travels Logo" />
+            <span>
+              Sai Travels & <br />
+              Driving School
+            </span>
+          </a>
+
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="travel-services.html">Travel Services</a></li>
+            <li><a href="driving-school.html">Driving School</a></li>
+            <li><a href="rto-services.html">RTO Services</a></li>
+            <li><a href="car-sales.html">Car Sales</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+
+          <div class="nav-actions">
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <main class="sell-page">
+      <section class="sell-hero">
+        <div class="container">
+          <div class="sell-hero-wrapper">
+            <div class="sell-hero-left">
+              <p class="sell-badge">Premium Car Marketplace</p>
+              <h1>Sell Your Car Easily & Quickly</h1>
+              <p class="sell-subtitle">
+                Fill the form below and submit your car. The listing will be
+                saved with pending status until admin approval.
+              </p>
+
+              <div class="hero-btns">
+                <a href="#sell-form" class="btn btn-gold">Start Selling</a>
+                <a href="car-sales.html" class="btn btn-outline"
+                  >View Listings</a
+                >
+              </div>
+
+              <div class="hero-stats">
+                <div class="stat-card">
+                  <div class="stat-icon">🚗</div>
+                  <h3>Premium</h3>
+                  <p>Listing Form</p>
+                </div>
+                <div class="stat-card">
+                  <div class="stat-icon">⚡</div>
+                  <h3>Fast</h3>
+                  <p>Submission</p>
+                </div>
+                <div class="stat-card">
+                  <div class="stat-icon">🛡️</div>
+                  <h3>Secure</h3>
+                  <p>Backend Save</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="sell-hero-right">
+              <div class="hero-image-card">
+                <img
+                  src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80"
+                  alt="Sell your car"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sell-form" class="sell-form-section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Sell Car Form</h2>
+            <p>
+              This form uses the same field names as your backend schema and
+              sends data to the correct route.
+            </p>
+          </div>
+
+          <form
+            id="sellCarForm"
+            class="sell-form-grid"
+            enctype="multipart/form-data"
+          >
+            <div class="form-card">
+              <h3>Section 1: Basic Details</h3>
+
+              <div class="form-group">
+                <label for="carTitle">Car Title *</label>
+                <input
+                  type="text"
+                  id="carTitle"
+                  name="carTitle"
+                  required
+                  placeholder="e.g. Hyundai i20 Sportz 2021"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="brand">Brand *</label>
+                <select id="brand" name="brand" required>
+                  <option value="">Select brand</option>
+                  <option>Maruti Suzuki</option>
+                  <option>Hyundai</option>
+                  <option>Tata</option>
+                  <option>Mahindra</option>
+                  <option>Honda</option>
+                  <option>Toyota</option>
+                  <option>Kia</option>
+                  <option>BMW</option>
+                  <option>Mercedes-Benz</option>
+                  <option>Audi</option>
+                  <option>Skoda</option>
+                  <option>Volkswagen</option>
+                </select>
+              </div>
+
+              <div class="split-fields">
+                <div class="form-group">
+                  <label for="model">Model *</label>
+                  <input
+                    type="text"
+                    id="model"
+                    name="model"
+                    required
+                    placeholder="Model"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="variant">Variant</label>
+                  <input
+                    type="text"
+                    id="variant"
+                    name="variant"
+                    placeholder="Variant"
+                  />
+                </div>
+              </div>
+
+              <div class="split-fields">
+                <div class="form-group">
+                  <label for="year">Year of Manufacture *</label>
+                  <select id="year" name="year" required>
+                    <option value="">Select year</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="regNo">Registration Number *</label>
+                  <input
+                    type="text"
+                    id="regNo"
+                    name="regNo"
+                    required
+                    placeholder="AP39AB1234"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-card">
+              <h3>Section 2: Vehicle Details</h3>
+
+              <div class="form-group">
+                <label>Fuel Type *</label>
+                <div class="pill-group">
+                  <label class="pill-option">
+                    <input
+                      type="radio"
+                      name="fuelType"
+                      value="Petrol"
+                      checked
+                    />
+                    <span>Petrol</span>
+                  </label>
+                  <label class="pill-option">
+                    <input type="radio" name="fuelType" value="Diesel" />
+                    <span>Diesel</span>
+                  </label>
+                  <label class="pill-option">
+                    <input type="radio" name="fuelType" value="Electric" />
+                    <span>Electric</span>
+                  </label>
+                  <label class="pill-option">
+                    <input type="radio" name="fuelType" value="CNG" />
+                    <span>CNG</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="split-fields">
+                <div class="form-group">
+                  <label for="kmDriven">KM Driven *</label>
+                  <input
+                    type="number"
+                    id="kmDriven"
+                    name="kmDriven"
+                    required
+                    placeholder="e.g. 34000"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="insurance">Insurance Status *</label>
+                  <select id="insurance" name="insurance" required>
+                    <option value="">Select status</option>
+                    <option>Valid</option>
+                    <option>Expired</option>
+                    <option>Third Party</option>
+                    <option>Comprehensive</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="location">Location *</label>
+                <input
+                  type="text"
+                  id="location"
+                  name="location"
+                  required
+                  placeholder="e.g. Hyderabad"
+                />
+              </div>
+            </div>
+
+            <div class="form-card upload-card">
+              <h3>Section 3: Upload Images</h3>
+
+              <div class="upload-box">
+                <div class="upload-icon">☁</div>
+                <h4>Upload Car Images</h4>
+                <p>Select up to 10 images</p>
+                <input
+                  type="file"
+                  id="images"
+                  name="images"
+                  accept="image/*"
+                  multiple
+                />
+              </div>
+
+              <div class="preview-grid" id="imagePreview"></div>
+            </div>
+
+            <div class="form-card small-card">
+              <h3>Section 4: Pricing</h3>
+
+              <div class="form-group">
+                <label for="price">Expected Price (₹) *</label>
+                <input
+                  type="number"
+                  id="price"
+                  name="price"
+                  required
+                  placeholder="Enter price"
+                />
+              </div>
+
+              <label class="check-option">
+                <input type="checkbox" id="negotiable" name="negotiable" />
+                <span>Negotiable</span>
+              </label>
+            </div>
+
+            <div class="form-card wide-card">
+              <h3>Section 5: Description</h3>
+
+              <div class="form-group">
+                <label for="description">Car Description</label>
+                <textarea
+                  id="description"
+                  name="description"
+                  placeholder="Describe condition, features, service history, tyre condition, mileage, accessories and extra details..."
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="form-card small-card">
+              <h3>Section 6: Contact Details</h3>
+
+              <div class="form-group">
+                <label for="name">Name *</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  placeholder="Your name"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  required
+                  placeholder="Phone number"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  placeholder="Email address"
+                />
+              </div>
+
+              <label class="check-option">
+                <input
+                  type="checkbox"
+                  id="whatsappAvailable"
+                  name="whatsappAvailable"
+                />
+                <span>WhatsApp available</span>
+              </label>
+            </div>
+
+            <div class="submit-wrap">
+              <button
+                type="submit"
+                class="btn btn-gold submit-btn"
+                id="submitBtn"
+              >
+                Post Your Car
+              </button>
+            </div>
+
+            <div class="submit-wrap">
+              <p id="formMessage" class="sell-form-message"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="features-section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Why Sell With Us</h2>
+            <p>
+              Better reach, clean presentation, and a premium listing
+              experience.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon">📢</div>
+              <h3>Instant Buyer Reach</h3>
+              <p>Your listing reaches interested buyers quickly.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">✅</div>
+              <h3>Verified Flow</h3>
+              <p>Listings go through approval before appearing publicly.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">🤝</div>
+              <h3>Easy Process</h3>
+              <p>Submit details, upload images, and wait for admin approval.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">💰</div>
+              <h3>Best Pricing</h3>
+              <p>Showcase your car with clear pricing and details.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div
+          class="footer-content"
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+          "
+        >
+          <div class="footer-section">
+            <h4 style="color: var(--accent-gold); margin-bottom: 1rem">
+              Contact Info
+            </h4>
+            <p style="color: var(--text-gray); margin-bottom: 0.5rem">
+              <strong>Phone: </strong><a href="tel:+917731883789">7731883789</a>
+            </p>
+            <p style="color: var(--text-gray); margin-bottom: 0.5rem">
+              <strong>Email:</strong>
+              <a
+                href="mailto:info@saidrivingschoolandtravels.in"
+                style="cursor: pointer"
+              >
+                info@saidrivingschoolandtravels.in
+              </a>
+            </p>
+            <strong>Address-1:</strong>
+            <p style="color: var(--text-gray); margin-bottom: 1rem">
+              Adisakthi Durgadevi Nilayam, Main road Eletipadu - 534320
+            </p>
+            <strong>Address-2:</strong>
+            <p style="color: var(--text-gray); margin-bottom: 1rem">
+              Near Penugonda Bus stand, penugonda - 534320
+            </p>
+          </div>
+        </div>
+
+        <div
+          style="
+            border-top: 1px solid rgba(244, 180, 0, 0.2);
+            padding-top: 2rem;
+            text-align: center;
+          "
+        >
+          <p>
+            Your trusted partner for<span class="gold-accent">Travel</span> and
+            <span class="gold-accent">Driving excellence</span>
+          </p>
+          <p>&copy; 2026 Sai Travels & Driving School. All rights reserved.</p>
+          <p style="color: var(--text-gray); margin-top: 1rem">
+            Follow us :
+
+            <a
+              href="https://www.instagram.com/sai_driving_school_eletipadu?igsh=YjBydjh6eGEyYXMy"
+              target="_blank"
+              style="margin-left: 10px"
+            >
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"
+                alt="Instagram"
+                width="24"
+                style="vertical-align: middle"
+              />
+            </a>
+
+            <a
+              href="https://www.facebook.com/100030336806818/"
+              target="_blank"
+              style="margin-left: 15px"
+            >
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+                alt="Facebook"
+                width="24"
+                style="vertical-align: middle"
+              />
+            </a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <button
+      id="back-to-top"
+      style="
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        background: var(--accent-gold);
+        color: var(--primary-dark);
+        border: none;
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+        cursor: pointer;
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+        z-index: 1000;
+        box-shadow: var(--shadow-md);
+      "
+    >
+      ↑
+    </button>
+    <button class="contact-btn">Get in Touch</button>
+
+    <a href="contact.html">
+      <button class="contact-btn">Get in Touch</button>
+    </a>
+    <a
+      href="https://wa.me/+917731883789"
+      class="whatsapp-float"
+      target="_blank"
+    >
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/733/733585.png"
+        alt="WhatsApp"
+      />
+    </a>
+
+    <script>
+      window.CAR_API_BASE_URL =
+        "https://sai-driving-school-backend.onrender.com";
+    </script>
+    <script src="sellcar.js"></script>
+  </body>
+</html>

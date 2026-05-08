@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buy & Sell Cars | Sai Travels Car Marketplace</title>
+    <meta
+      name="description"
+      content="Buy verified cars or sell your vehicle easily with Sai Travels car marketplace. Trusted listings with transparent pricing."
+    />
+    <meta
+      name="keywords"
+      content="Buy Cars India, Sell Cars Online, Used Cars, Car Marketplace, Sai Travels Cars"
+    />
+    <link rel="icon" href="./images/Travel-logo.png" />
+    <link
+      rel="canonical"
+      href="https://saidrivingschoolandtravels.in/car-sales.html"
+    />
+    <meta property="og:title" content="Car Marketplace | Sai Travels" />
+    <meta
+      property="og:image"
+      content="https://saidrivingschoolandtravels.in/images/Travel-logo.png"
+    />
+    <meta name="theme-color" content="#0b1f3a" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .car-list-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+        margin-top: 2rem;
+      }
+
+      .car-list-card {
+        background: #0e2a50;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        transition: 0.3s;
+      }
+
+      .car-list-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .car-list-image img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .car-list-content {
+        padding: 1.5rem;
+        color: white;
+      }
+
+      .car-price {
+        color: #f4b400;
+        font-size: 1.2rem;
+        margin: 10px 0;
+      }
+
+      .car-meta {
+        list-style: none;
+        padding: 0;
+        font-size: 0.9rem;
+        color: #ccc;
+      }
+
+      .car-card-buttons {
+        display: flex;
+        gap: 10px;
+        margin-top: 1rem;
+      }
+
+      .btn {
+        padding: 10px 16px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 0.9rem;
+      }
+
+      .btn-primary {
+        background: #f4b400;
+        color: black;
+      }
+
+      .btn-secondary {
+        background: #1f3b6f;
+        color: white;
+      }
+
+      /* FIXED FLOAT BUTTON */
+      .floating-contact {
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        z-index: 9999;
+      }
+
+      .whatsapp {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: #25d366;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 28px;
+        text-decoration: none;
+      }
+
+      .contact-btn-fixed {
+        background: #f4b400;
+        color: black;
+        padding: 10px 18px;
+        border-radius: 25px;
+        text-decoration: none;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <div class="nav-container">
+        <a href="index.html" class="logo">
+          <img src="images/Travel-logo.png" alt="Sai Travels Logo" />
+          <span>
+            Sai Travels & <br />
+            Driving School
+          </span>
+        </a>
+
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="travel-services.html">Travel Services</a></li>
+          <li><a href="driving-school.html">Driving School</a></li>
+          <li><a href="rto-services.html">RTO Services</a></li>
+          <li><a href="car-sales.html">Car Sales</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="mobile-menu-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main class="car-sales-page">
+      <section class="car-sales-hero">
+        <div class="container">
+          <div class="car-sales-hero-content">
+            <div class="car-sales-text">
+              <span class="car-sales-badge">Trusted Car Marketplace</span>
+              <h1>Buy Verified Cars With a Premium Experience</h1>
+              <p>
+                Explore approved car listings with clean details, transparent
+                pricing, and direct seller information.
+              </p>
+
+              <div class="car-sales-hero-buttons">
+                <a href="#featured-cars" class="btn btn-primary">Browse Cars</a>
+                <a href="sellcar.html" class="btn btn-secondary"
+                  >Sell Your Car</a
+                >
+              </div>
+
+              <div class="car-sales-highlights">
+                <div class="highlight-box">
+                  <h3 id="approvedCount">0+</h3>
+                  <p>Approved Listings</p>
+                </div>
+                <div class="highlight-box">
+                  <h3>Trusted</h3>
+                  <p>Seller Details</p>
+                </div>
+                <div class="highlight-box">
+                  <h3>Easy</h3>
+                  <p>Buy & Sell Process</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="car-sales-image">
+              <img
+                src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
+                alt="Premium showroom car"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="featured-cars" class="featured-cars-section">
+        <div class="container">
+          <h2 class="section-title">Available Cars</h2>
+          <div id="carLoading" class="cars-state-message">Loading cars...</div>
+          <div id="carEmpty" class="cars-state-message" style="display: none">
+            No approved cars found right now.
+          </div>
+
+          <div class="car-list-grid" id="carList"></div>
+        </div>
+      </section>
+
+      <section class="sell-car-cta">
+        <div class="container">
+          <div class="sell-car-box">
+            <div>
+              <h2>Want to Sell Your Car?</h2>
+              <p>
+                Submit your vehicle using our premium listing form. Your car
+                will be sent to the backend and stay pending until admin
+                approval.
+              </p>
+            </div>
+            <a href="sellcar.html" class="btn btn-primary">Post Your Car</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div
+          class="footer-content"
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+          "
+        >
+          <div class="footer-section">
+            <h4 style="color: var(--accent-gold); margin-bottom: 1rem">
+              Contact Info
+            </h4>
+            <p style="color: var(--text-gray); margin-bottom: 0.5rem">
+              <strong>Phone: </strong><a href="tel:+917731883789">7731883789</a>
+            </p>
+            <p style="color: var(--text-gray); margin-bottom: 0.5rem">
+              <strong>Email:</strong>
+              <a
+                href="mailto:info@saidrivingschoolandtravels.in"
+                style="cursor: pointer"
+              >
+                info@saidrivingschoolandtravels.in
+              </a>
+            </p>
+            <strong>Address-1:</strong>
+            <p style="color: var(--text-gray); margin-bottom: 1rem">
+              Adisakthi Durgadevi Nilayam, Main road Eletipadu - 534320
+            </p>
+            <strong>Address-2:</strong>
+            <p style="color: var(--text-gray); margin-bottom: 1rem">
+              Near Penugonda Bus stand, penugonda - 534320
+            </p>
+          </div>
+        </div>
+
+        <div
+          style="
+            border-top: 1px solid rgba(244, 180, 0, 0.2);
+            padding-top: 2rem;
+            text-align: center;
+          "
+        >
+          <p>
+            Your trusted partner for<span class="gold-accent">Travel</span> and
+            <span class="gold-accent">Driving excellence</span>
+          </p>
+          <p>&copy; 2026 Sai Travels & Driving School. All rights reserved.</p>
+          <p style="color: var(--text-gray); margin-top: 1rem">
+            Follow us :
+
+            <a
+              href="https://www.instagram.com/sai_driving_school_eletipadu?igsh=YjBydjh6eGEyYXMy"
+              target="_blank"
+              style="margin-left: 10px"
+            >
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"
+                alt="Instagram"
+                width="24"
+                style="vertical-align: middle"
+              />
+            </a>
+
+            <a
+              href="https://www.facebook.com/100030336806818/"
+              target="_blank"
+              style="margin-left: 15px"
+            >
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+                alt="Facebook"
+                width="24"
+                style="vertical-align: middle"
+              />
+            </a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <button
+      id="back-to-top"
+      style="
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        background: var(--accent-gold);
+        color: var(--primary-dark);
+        border: none;
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+        cursor: pointer;
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+        z-index: 1000;
+        box-shadow: var(--shadow-md);
+      "
+    >
+      ↑
+    </button>
+    <button class="contact-btn">Get in Touch</button>
+
+    <a href="contact.html">
+      <button class="contact-btn">Get in Touch</button>
+    </a>
+    <a
+      href="https://wa.me/+917731883789"
+      class="whatsapp-float"
+      target="_blank"
+    >
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/733/733585.png"
+        alt="WhatsApp"
+      />
+    </a>
+
+    <script>
+      window.CAR_API_BASE_URL = "https://sai-driving-school-backend.onrender.com/cars";
+    </script>
+    <script src="carsales.js"></script>
+  </body>
+</html>
